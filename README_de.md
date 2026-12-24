@@ -709,7 +709,7 @@ python -m pytest -v
 ### Gesetzlicher Haftungsausschluss (§ 521 BGB Gefälligkeitsrecht)
 Diese Software wird unentgeltlich zur Verfügung gestellt. Gemäß den Bestimmungen des deutschen Schenkungs- und Gefälligkeitsrechts (§ 521 BGB) ist die Haftung des Autors und der Beitragenden auf Vorsatz und grobe Fahrlässigkeit beschränkt. Die Bereitstellung erfolgt wie besehen (*as is*) ohne jegliche ausdrückliche oder stillschweigende Gewährleistung.
 
-### Sicherheits- und Reaktionszusagen
+### Sicherheits- und Reaktionsziele
 Sicherheitsmeldungen werden gemäß [SECURITY.md](SECURITY.md) mit einer angestrebten 48-Stunden-Reaktionsfrist und einer 5-Werktage-Triage behandelt.
 
 ### Herkunft & Assistenzhinweis

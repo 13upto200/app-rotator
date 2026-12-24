@@ -659,7 +659,7 @@ App Rotator is engineered from the ground up for strict security:
 - **Zero Network Ingestion or Egress**: Does not open outbound network connections, make telemetry calls, or contact remote servers.
 - **Unprivileged Execution (`RunAsInvoker`)**: Never requires or requests administrative privileges. Runs entirely inside standard user context.
 - **Strict Path Sandboxing**: Refuses to terminate processes without a verified, matched executable path on disk.
-- **48-Hour Response SLA & 5-Day Triage**: We provide an initial response to security vulnerability disclosures within 48 hours and a comprehensive technical triage within 5 business days. See [SECURITY.md](SECURITY.md) for vulnerability reporting procedures.
+- **48-Hour Response SLA & 5-Day Triage**: We aim to provide an initial response to security vulnerability disclosures within 48 hours and a comprehensive technical triage within 5 business days. See [SECURITY.md](SECURITY.md) for vulnerability reporting procedures.
 
 ---
 
@@ -709,7 +709,7 @@ python -m pytest -v
 ### Statutory Liability Limitation (§ 521 BGB Gefälligkeitsrecht)
 This software is made available free of charge without commercial compensation. In accordance with German statutory law (§ 521 BGB - *Gefälligkeitsrecht / Gratuitous Performance*), the liability of the author and contributors is strictly limited to intentional misconduct (*Vorsatz*) and gross negligence (*grobe Fahrlässigkeit*). The software is provided "as is", without warranty of any kind, express or implied.
 
-### Security Response Commitment
+### Security Response Goal
 Security disclosures are governed by [SECURITY.md](SECURITY.md), providing a 48-hour response acknowledgment and a 5-business-day triage goal.
 
 ### Origin & Assistance Disclosure
