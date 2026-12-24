@@ -14,7 +14,7 @@
 - Compatibility Pointer: `llm.txt`
 - Entry points: `app-rotator` CLI (`run`, `tray`, `play`, `pause`, `stop`, `status`, `config-init`, `config-validate`)
 - State: `%LOCALAPPDATA%\AppRotator\state.json`, commands in `command.json`, events in `events.jsonl`, single-instance file lock (`app-rotator.lock`)
-- Security: `SECURITY.md` (100% Local-First, Fail-Closed, Path-Restricted, Non-Elevation `RunAsInvoker`, Zero Network Egress, 48h Response SLA & 5-Day Triage Guarantee)
+- Security: `SECURITY.md` (100% Local-First, Fail-Closed, Path-Restricted, Non-Elevation `RunAsInvoker`, Zero Network Egress, 48h Response SLA & 5-Day Triage Goal)
 - Licenses: `THIRD_PARTY_LICENSES.md` (Level 1 SBOM, Invariant Cross-Reference Matrix, Pillow, psutil, pystray, pytest, ruff, setuptools), plain-text Level 1 SBOM companion inventory in `THIRD_PARTY_LICENSES.txt`
 - CI: `.github/workflows/` (`tests.yml` Windows matrix across Python 3.11, 3.12, 3.13; `auto-assign.yml`, `label-sync.yml`, `stale.yml`, `welcome.yml`)
 - Documentation: `README.md` (EN), `README_de.md` (DE), `CONTRIBUTING.md` (EN/DE Guidelines & Plan D), `CODE_OF_CONDUCT.md` (Bilingual), `CHANGELOG.md`
@@ -43,7 +43,7 @@ python -m venv .venv
 7. `INV-LOCKFILE-07`: Single-Instance File Lock Protection (`app-rotator.lock` on tray and engine run).
 8. `INV-AUMID-08`: Non-Invasive AppX Shell Activation (`explorer.exe shell:AppsFolder/<AUMID>`).
 9. `INV-SYNC-09`: Cloud-Sync & Conflict Resilience (Runtime state outside cloud paths; `.gitignore` conflict filters).
-10. `INV-SLA-10`: 48h Security SLA & 5-Day Triage Guarantee.
+10. `INV-SLA-10`: 48h Security SLA & 5-Day Triage Goal.
 
 ## Layout & Architecture
 

@@ -30,7 +30,7 @@ Inakzeptables Verhalten umfasst:
 
 Wenn Sie problematisches Verhalten beobachten, melden Sie es bitte über die im
 Repository vorgesehenen GitHub-Kanäle oder vertraulich an die Maintainer:
-- E-Mail (primär): `security@open-bricks.org` oder `lukas@open-bricks.org`
+- E-Mail (primär): `kontakt@lukas-geiger-ai.de`
 - GitHub Private Vulnerability Reporting (sekundär, sofern aktiviert): [Security Advisories](https://github.com/dev-bricks/app-rotator/security/advisories)
 
 Sensible Meldungen sollen nicht in öffentlichen Issues gepostet werden.
@@ -67,7 +67,7 @@ Unacceptable behavior includes:
 
 If you observe unacceptable behavior, please report it via GitHub or confidentially
 to the project maintainers:
-- Email (primary): `security@open-bricks.org` or `lukas@open-bricks.org`
+- Email (primary): `kontakt@lukas-geiger-ai.de`
 - GitHub Private Vulnerability Reporting (secondary, when enabled): [Security Advisories](https://github.com/dev-bricks/app-rotator/security/advisories)
 
 Do not post sensitive reports in public issues. All complaints will be reviewed

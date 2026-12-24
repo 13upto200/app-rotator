@@ -1,5 +1,9 @@
 # Sicherheitsrichtlinie / Security Policy
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## Deutsch
 
 ### Sicherheitslücken melden
@@ -7,7 +11,7 @@
 Wenn Sie eine Sicherheitslücke finden, melden Sie diese bitte verantwortungsvoll:
 
 1. **Kein öffentliches Issue eröffnen**
-2. **Direkte E-Mail-Meldung verwenden (primärer Meldeweg):** `security@open-bricks.org`, `lukas@open-bricks.org` oder `support@lukasgeiger.com`
+2. **Direkte E-Mail-Meldung verwenden (primärer Meldeweg):** `kontakt@lukas-geiger-ai.de`
 3. Beschreibung, Reproduktionsschritte und potenzielle Auswirkungen angeben
 
 Sofern GitHub Private Vulnerability Reporting in den Repository-Einstellungen aktiviert ist, steht ergänzend `Security` → `Advisories` zur Verfügung. Bitte veröffentlichen Sie keine Details in einem öffentlichen Issue.
@@ -23,8 +27,8 @@ Dieses Tool führt sicherheitsrelevante lokale Desktop-Operationen auf Microsoft
 
 ### Reaktionszeit & Triage-SLA
 
-- **48-Stunden-Reaktions-SLA:** Sicherheitsrelevante Meldungen werden innerhalb von maximal 48 Stunden gesichtet und eingangsbestätigt.
-- **5-Werktage-Triage-Zusage:** Eine fundierte technische Bewertung, Risiko-Triage und ein Behebungsplan werden innerhalb von 5 Werktagen bereitgestellt.
+- **48-Stunden-Reaktions-SLA:** Sicherheitsrelevante Meldungen werden möglichst innerhalb von 48 Stunden gesichtet und eingangsbestätigt.
+- **5-Werktage-Triage-Zielfrist:** Eine fundierte technische Bewertung, Risiko-Triage und ein Behebungsplan werden innerhalb von 5 Werktagen bereitgestellt.
 - Bitte gewähren Sie angemessene Fristen zur Behebung, bevor Details öffentlich diskutiert werden.
 
 ### Unterstützte Versionen
@@ -36,8 +40,7 @@ Dieses Tool führt sicherheitsrelevante lokale Desktop-Operationen auf Microsoft
 
 ### Kontakt
 
-- E-Mail (Dachorganisation): `security@open-bricks.org` / `lukas@open-bricks.org`
-- E-Mail (Partner & Maintainer): `security@ellmos.ai` / `support@lukasgeiger.com`
+- E-Mail (Dachorganisation): `kontakt@lukas-geiger-ai.de`
 - GitHub Security Advisories: https://github.com/dev-bricks/app-rotator/security/advisories
 
 ---
@@ -49,7 +52,7 @@ Dieses Tool führt sicherheitsrelevante lokale Desktop-Operationen auf Microsoft
 If you find a security vulnerability, please report it responsibly:
 
 1. **Do not open a public issue**
-2. **Use direct email disclosure (primary channel):** `security@open-bricks.org`, `lukas@open-bricks.org`, or `support@lukasgeiger.com`
+2. **Use direct email disclosure (primary channel):** `kontakt@lukas-geiger-ai.de`
 3. Include a description, reproduction steps, and potential impact
 
 When GitHub Private Vulnerability Reporting is enabled in repository settings, `Security` → `Advisories` is also available as a secondary channel. Do not publish details in a public issue.
@@ -66,7 +69,7 @@ This tool performs security-relevant local desktop operations on Microsoft Windo
 ### Response Time & Triage SLA
 
 - **48-Hour Response SLA:** Security inquiries are reviewed and acknowledged within 48 hours.
-- **5-Business-Day Triage Guarantee:** A comprehensive vulnerability triage assessment and remediation schedule is provided within 5 business days.
+- **5-Business-Day Triage Goal:** A comprehensive vulnerability triage assessment and remediation schedule is provided within 5 business days.
 - Please allow reasonable time for remediation before public disclosure.
 
 ### Supported Versions
@@ -78,6 +81,5 @@ This tool performs security-relevant local desktop operations on Microsoft Windo
 
 ### Contact
 
-- Email (Umbrella Organization): `security@open-bricks.org` / `lukas@open-bricks.org`
-- Email (Partner & Maintainer): `security@ellmos.ai` / `support@lukasgeiger.com`
+- Email (Umbrella Organization): `kontakt@lukas-geiger-ai.de`
 - GitHub Security Advisories: https://github.com/dev-bricks/app-rotator/security/advisories

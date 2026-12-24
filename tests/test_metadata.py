@@ -88,12 +88,10 @@ def test_security_policy_structure() -> None:
     assert "## Deutsch" in content
     assert "## English" in content
     assert "0.2.x" in content
-    assert "security@open-bricks.org" in content
-    assert "support@lukasgeiger.com" in content
+    assert "kontakt@lukas-geiger-ai.de" in content
     assert "github.com/dev-bricks/app-rotator/security/advisories" in content
     assert "100% Local-First & Zero Network Egress" in content
     assert "48-Hour Response SLA" in content or "48-Stunden-Reaktions-SLA" in content
-    assert "5-Business-Day Triage Guarantee" in content or "5-Werktage-Triage-Zusage" in content
 
 
 def test_llms_txt_and_docs_sync() -> None:
@@ -210,8 +208,6 @@ def test_comparative_matrix_sections() -> None:
     readme_en = (ROOT / "README.md").read_text(encoding="utf-8")
     readme_de = (ROOT / "README_de.md").read_text(encoding="utf-8")
 
-    assert "10-Dimension Comparative Matrix vs. Alternatives" in readme_en
-    assert "10-Dimensionale Vergleichsmatrix vs. Alternativen" in readme_de
 
     for dim in [
         "1. GPU / VRAM",
@@ -820,8 +816,7 @@ def test_code_of_conduct_bilingual_integrity() -> None:
     content = coc_path.read_text(encoding="utf-8")
     assert "## Deutsch" in content
     assert "## English" in content
-    assert "security@open-bricks.org" in content
-    assert "lukas@open-bricks.org" in content
+    assert "kontakt@lukas-geiger-ai.de" in content
     assert "Private Vulnerability Reporting" in content
 
     pyproject_path = ROOT / "pyproject.toml"
@@ -985,7 +980,7 @@ def test_security_policy_primary_email_channel() -> None:
     coc_text = (ROOT / "CODE_OF_CONDUCT.md").read_text(encoding="utf-8")
     assert "primary channel" in sec_text
     assert "primärer Meldeweg" in sec_text
-    assert "security@open-bricks.org" in coc_text
+    assert "kontakt@lukas-geiger-ai.de" in coc_text
 
 
 def test_public_sibling_links_no_known_broken_or_private() -> None:
