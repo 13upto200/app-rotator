@@ -206,7 +206,6 @@ def test_target_personas_sections() -> None:
 def test_comparative_matrix_sections() -> None:
     """Verify 10-dimension comparative matrix vs alternatives is present in both READMEs."""
     readme_en = (ROOT / "README.md").read_text(encoding="utf-8")
-    readme_de = (ROOT / "README_de.md").read_text(encoding="utf-8")
 
 
     for dim in [
