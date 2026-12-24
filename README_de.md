@@ -18,24 +18,19 @@
 <p align="center">
   <a href="https://github.com/dev-bricks/app-rotator/actions/workflows/tests.yml"><img src="https://github.com/dev-bricks/app-rotator/actions/workflows/tests.yml/badge.svg?branch=master" alt="CI"></a>
   <a href="https://github.com/dev-bricks/app-rotator/releases"><img src="https://img.shields.io/badge/version-0.2.3-blue.svg" alt="Version 0.2.3"></a>
-  <a href="https://github.com/dev-bricks/app-rotator"><img src="https://img.shields.io/badge/pytest-87%20passed%20%7C%20100%25%20green-brightgreen.svg" alt="Pytest Passing"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.11%20%7C%203.12%20%7C%203.13-blue.svg" alt="Python-Versionen"></a>
   <a href="https://github.com/dev-bricks/app-rotator"><img src="https://img.shields.io/badge/Plattform-Windows-blue.svg" alt="Plattform: Windows"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Lizenz-MIT-green.svg" alt="Lizenz: MIT"></a>
   <a href="NOTICE"><img src="https://img.shields.io/badge/Attribution-NOTICE-blue.svg" alt="Attribution: NOTICE"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Mitwirken-Leitfaden-blue.svg" alt="Mitwirken: Leitfaden"></a>
   <a href="CODE_OF_CONDUCT.md"><img src="https://img.shields.io/badge/Verhaltenskodex-v2.1-blue.svg" alt="Verhaltenskodex: v2.1"></a>
-  <a href="THIRD_PARTY_LICENSES.txt"><img src="https://img.shields.io/badge/Level%201%20SBOM-Plain%20Text%20Auditiert-brightgreen.svg" alt="Level 1 SBOM: Plain Text"></a>
-  <a href="SECURITY.md"><img src="https://img.shields.io/badge/Privatsph%C3%A4re-100%25%20Local--First%20%7C%20Zero--Egress-brightgreen.svg" alt="Privatsphäre: Local-First"></a>
   <a href="SECURITY.md"><img src="https://img.shields.io/badge/Sicherheit-RunAsInvoker%20%7C%20Non--Elevation-blue.svg" alt="Sicherheit: RunAsInvoker"></a>
-  <a href="SECURITY.md"><img src="https://img.shields.io/badge/Sicherheits--SLA-48h%20Antwort%20%7C%205T%20Triage-blue.svg" alt="Sicherheits-SLA"></a>
   <a href="https://astral.sh/ruff"><img src="https://img.shields.io/badge/Code--Stil-Ruff-000000.svg" alt="Code-Stil: Ruff"></a>
   <a href="https://github.com/dev-bricks"><img src="https://img.shields.io/badge/Org-dev--bricks-orange.svg" alt="Org: dev-bricks"></a>
   <a href="https://github.com/open-bricks"><img src="https://img.shields.io/badge/Dachverband-open--bricks-blueviolet.svg" alt="Dachverband: open-bricks"></a>
   <a href="SKILL.md"><img src="https://img.shields.io/badge/Produkt--Skill-SKILL.md-blue.svg" alt="Produkt-Skill"></a>
   <a href="llms.txt"><img src="https://img.shields.io/badge/llms.txt-Bereit-blue.svg" alt="LLM-Kontext"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Verifiziert-2026--12--06-informational.svg" alt="Verifikationsdatum"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Zuletzt%20gepr%C3%BCft-2026--12--06-informational.svg" alt="Zuletzt geprüft"></a>
 </p>
 
 ---
@@ -52,7 +47,7 @@
 | 06 | [System-Tray & Native Einstellungs-UI](#system-tray--native-einstellungs-ui) | [#sec-06](#sec-06) |
 | 07 | [Benutzerbezogene Desktop-Installation](#benutzerbezogene-desktop-installation) | [#sec-07](#sec-07) |
 | 08 | [Zielgruppen & Auffindbarkeit](#zielgruppen--auffindbarkeit) | [#sec-08](#sec-08) |
-| 09 | [10-Dimensionale Vergleichsmatrix vs. Alternativen](#10-dimensionale-vergleichsmatrix-vs-alternativen) | [#sec-09](#sec-09) |
+| 09 | [Eigenschaften im Überblick](#10-dimensionale-vergleichsmatrix-vs-alternativen) | [#sec-09](#sec-09) |
 | 10 | [Governance- & Laufzeit-Invarianten](#governance---laufzeit-invarianten) | [#sec-10](#sec-10) |
 | 11 | [End-to-End-Ausführungslebenszyklus](#end-to-end-ausfuehrungslebenszyklus) | [#sec-11](#sec-11) |
 | 12 | [Geschwisterwerkzeuge & Partner-Matrix](#geschwisterwerkzeuge--partner-matrix) | [#sec-12](#sec-12) |
@@ -71,7 +66,7 @@
 - [6. System-Tray & Native Einstellungs-UI](#system-tray--native-einstellungs-ui)
 - [7. Benutzerbezogene Desktop-Installation](#benutzerbezogene-desktop-installation)
 - [8. Zielgruppen & Auffindbarkeit](#zielgruppen--auffindbarkeit)
-- [9. 10-Dimensionale Vergleichsmatrix vs. Alternativen](#10-dimensionale-vergleichsmatrix-vs-alternativen)
+- [9. Eigenschaften im Überblick](#10-dimensionale-vergleichsmatrix-vs-alternativen)
 - [10. Governance- & Laufzeit-Invarianten](#governance---laufzeit-invarianten)
 - [11. End-to-End-Ausführungslebenszyklus](#end-to-end-ausfuehrungslebenszyklus)
 - [12. Geschwisterwerkzeuge & Partner-Matrix](#geschwisterwerkzeuge--partner-matrix)
@@ -406,22 +401,20 @@ App Rotator wurde für Entwickler und Power-User konzipiert, die mehrere ressour
 ---
 
 <a id="sec-09"></a><a id="10-dimension-comparative-matrix-vs-alternatives"></a><a id="10-dimensionale-vergleichsmatrix-vs-alternativen"></a>
-## 9. 10-Dimensionale Vergleichsmatrix vs. Alternativen
+## 9. Eigenschaften im Überblick
 
-Die folgende Matrix stellt **App Rotator** alternativen Ansätzen über 10 technische und betriebliche Dimensionen gegenüber, verknüpft mit den Governance- und Laufzeit-Invarianten:
-
-| Technische Dimension | Invariante | App Rotator (`dev-bricks`) | Manueller Task-Manager / Alt+F4 | Windows Energiesparmodus | Generische Prozess-Killer / AutoHotkey | VM- / Container-Sandboxen (WSL2/Docker) |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. VRAM-/GPU-Bereinigung** | `INV-LOCAL-01` | **Automatische Leerlaufphase** (vollständige Freigabe) | Manuell & fehleranfällig | Friert Zustand ein; leert VRAM nicht | Harter Abbruch ohne Abkühlphase | Hoher Overhead; GPU-Passthrough komplex |
-| **2. Privilegiengrenze** | `INV-UNPRIV-02` | **100% Unprivilegiert** (`RunAsInvoker`) | Benutzer oder Admin | Systemdienst | Verlangt oft Administratorrechte | Hypervisor / Admin-Rechte erforderlich |
-| **3. Fail-Closed Standard** | `INV-DRYRUN-03` | **Ja** (`enabled: false`, `dry_run: true`) | Nein (sofortige Aktion) | N/A | Nein (sofortige Ausführung) | Nein |
-| **4. Strenge Pfadgrenzen** | `INV-SCOPING-04` | **Exe-Name + Pfadrestriktion** (kein CLI-Abschuss) | Nur Prozessname (Fehlerrisiko) | N/A | Meist nur Prozessname / Wildcard | Container-Namespace |
-| **5. Atomare Persistenz** | `INV-ATOMIC-05` | **Atomares Tempfile + Replace** (`os.replace`) | Keine | Hibernation-Abbild | Direktes Überschreiben | Volume-Snapshots |
-| **6. Provider-Delegation** | `INV-DELEGATION-06` | **Entkoppelter CLI-Vertrag** (`pause-all`/`cancel`) | Keine | Keine | Unkontrolliertes Beenden | Container-Lifecycle-Hooks |
-| **7. Single-Instance Mutex** | `INV-LOCKFILE-07` | **Exklusiver Datei-Lock** (`app-rotator.lock`) | Keine | OS-Power-Lock | Oft fehlend | Docker-Daemon |
-| **8. UWP / AppX-Aktivierung**| `INV-AUMID-08` | **Natives Shell AppFolder-Protokoll** (`AUMID`) | Interaktiver Klick | N/A | Scheitert oft an AppX-Sandbox | Nur Headless / keine UWP-Apps |
-| **9. Cloud-Sync-Schutz** | `INV-SYNC-09` | **Zustand in `%LOCALAPPDATA%`**, `.gitignore` gehärtet | N/A | N/A | Verschmutzt oft Cloud-Ordner | Getrennte Dateisystem-Volumes |
-| **10. Sicherheits-SLA** | `INV-SLA-10` | **48h Antwort / 5T Triage SLA** (`SECURITY.md`) | Hersteller-Zyklus | Microsoft-Zyklus | Community Best-Effort (kein SLA) | Upstream-Hersteller |
+| Technische Dimension | Invariante | App Rotator (`dev-bricks`) |
+| :--- | :--- | :--- |
+| **1. VRAM-/GPU-Bereinigung** | `INV-LOCAL-01` | **Automatische Leerlaufphase** (vollständige Freigabe) |
+| **2. Privilegiengrenze** | `INV-UNPRIV-02` | **100% Unprivilegiert** (`RunAsInvoker`) |
+| **3. Fail-Closed Standard** | `INV-DRYRUN-03` | **Ja** (`enabled: false`, `dry_run: true`) |
+| **4. Strenge Pfadgrenzen** | `INV-SCOPING-04` | **Exe-Name + Pfadrestriktion** (kein CLI-Abschuss) |
+| **5. Atomare Persistenz** | `INV-ATOMIC-05` | **Atomares Tempfile + Replace** (`os.replace`) |
+| **6. Provider-Delegation** | `INV-DELEGATION-06` | **Entkoppelter CLI-Vertrag** (`pause-all`/`cancel`) |
+| **7. Single-Instance Mutex** | `INV-LOCKFILE-07` | **Exklusiver Datei-Lock** (`app-rotator.lock`) |
+| **8. UWP / AppX-Aktivierung**| `INV-AUMID-08` | **Natives Shell AppFolder-Protokoll** (`AUMID`) |
+| **9. Cloud-Sync-Schutz** | `INV-SYNC-09` | **Zustand in `%LOCALAPPDATA%`**, `.gitignore` gehärtet |
+| **10. Sicherheits-SLA** | `INV-SLA-10` | **48h Antwort / 5T Triage SLA** (`SECURITY.md`) |
 
 ---
 
@@ -441,7 +434,7 @@ Die folgenden 10 Invarianten sichern jede Ausführung von `app-rotator` verbindl
 | **7. Single-Instance Dateisperre** | `INV-LOCKFILE-07` | Exklusive Dateisperre (`app-rotator.lock`) für Tray und Engine. | Zweitstart bricht sofort mit definiertem Exit-Code ab. |
 | **8. Nicht-invasive AppX-Nutzung** | `INV-AUMID-08` | UWP-/MSIX-Aktivierung über standardisiertes Windows Shell AppFolder. | Subprocess-Aufrufe nutzen feste Parametervektoren ohne Shell. |
 | **9. Cloud-Sync-Resilienz** | `INV-SYNC-09` | Laufzeitdaten unter `%LOCALAPPDATA%`; `.gitignore` Konfliktfilter. | Datenablage außerhalb von OneDrive; Git ignoriert Sync-Kopien. |
-| **10. 48h Sicherheits-SLA** | `INV-SLA-10` | 48h Eingangsbestätigung und verbindliche 5-Werktage-Triage-Zusage. | Dokumentiert in `SECURITY.md` und abgesichert durch Tests. |
+| **10. 48h Sicherheits-SLA** | `INV-SLA-10` | 48h Eingangsbestätigung und 5-Werktage-Triage-Zielfrist. | Dokumentiert in `SECURITY.md` und abgesichert durch Tests. |
 
 ---
 
@@ -666,7 +659,7 @@ App Rotator wurde nach strengen Sicherheits- und Datenschutzprinzipien entwickel
 - **Keinerlei Netzwerkzugriff**: Das Tool öffnet keine Netzwerk-Sockets, sammelt keine Nutzungsdaten und baut keinerlei Verbindung zu externen Servern auf.
 - **Unprivilegierte Ausführung (`RunAsInvoker`)**: Zu keinem Zeitpunkt werden Administratorrechte angefordert. Das Tool arbeitet vollständig im normalen Benutzerkontext.
 - **Striktes Pfad-Sandboxing**: Prozesse werden nur dann beendet, wenn ihr Ausführungspfad zweifelsfrei mit den definierten Filtern übereinstimmt.
-- **48-Stunden-Reaktions-SLA & 5-Werktage-Triage**: Sicherheitsmeldungen werden binnen 48 Stunden bestätigt und innerhalb von maximal 5 Werktagen technisch bewertet. Details siehe [SECURITY.md](SECURITY.md).
+- **48-Stunden-Reaktions-SLA & 5-Werktage-Triage**: Sicherheitsmeldungen werden binnen 48 Stunden bestätigt und möglichst innerhalb von 5 Werktagen technisch bewertet. Details siehe [SECURITY.md](SECURITY.md).
 
 ---
 
@@ -716,8 +709,8 @@ python -m pytest -v
 ### Gesetzlicher Haftungsausschluss (§ 521 BGB Gefälligkeitsrecht)
 Diese Software wird unentgeltlich zur Verfügung gestellt. Gemäß den Bestimmungen des deutschen Schenkungs- und Gefälligkeitsrechts (§ 521 BGB) ist die Haftung des Autors und der Beitragenden auf Vorsatz und grobe Fahrlässigkeit beschränkt. Die Bereitstellung erfolgt wie besehen (*as is*) ohne jegliche ausdrückliche oder stillschweigende Gewährleistung.
 
-### Sicherheits- und Reaktionszusagen
-Sicherheitsmeldungen werden gemäß [SECURITY.md](SECURITY.md) mit einer verbindlichen 48-Stunden-Reaktionszusage und einer 5-Werktage-Triage behandelt.
+### Sicherheits- und Reaktionsziele
+Sicherheitsmeldungen werden gemäß [SECURITY.md](SECURITY.md) mit einer angestrebten 48-Stunden-Reaktionsfrist und einer 5-Werktage-Triage behandelt.
 
 ### Herkunft & Assistenzhinweis
 Idee & Abnahme: Geiger · Textassistenz: LLM-gestützt · Grafik: SVG-generiert

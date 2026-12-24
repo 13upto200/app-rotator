@@ -78,7 +78,7 @@ verified:
   License / Scope: .gitignore / Architecture. Status: VERIFIED.
 
 [INV-SLA-10] 48h Security Response SLA & 5-Day Triage:
-  Enforcement: 48h vulnerability acknowledgment and 5-day triage commitment.
+  Enforcement: 48h vulnerability acknowledgment and 5-day triage goal.
   License / Scope: SECURITY.md. Status: VERIFIED.
 
 
@@ -265,5 +265,5 @@ liability of the author and contributors is strictly limited to intent (Vorsatz)
 and gross negligence (grobe Fahrlässigkeit).
 
 Security vulnerability disclosures are governed by the policy published in
-SECURITY.md, committing to a 48-hour response SLA and 5-day triage acknowledgment.
+SECURITY.md, aiming for a 48-hour response SLA and 5-day triage acknowledgment.
 ================================================================================

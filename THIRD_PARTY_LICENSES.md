@@ -59,7 +59,7 @@ The 10 Governance and Runtime Invariants of `app-rotator` are mapped directly to
 | `INV-LOCKFILE-07` | **Single-Instance Mutex Lock** | `app-rotator.lock` file mutex | Exclusive file lock prevents concurrent engine or tray execution |
 | `INV-AUMID-08` | **Non-Invasive AppX Shell Activation** | `explorer.exe shell:AppsFolder/` | Subprocess invocations use fixed parameter vectors without shell execution |
 | `INV-SYNC-09` | **Cloud-Sync & Conflict Resilience** | `%LOCALAPPDATA%` path & `.gitignore` | State stored outside OneDrive; `.gitignore` contains sync conflict filters |
-| `INV-SLA-10` | **48h Security SLA & 5-Day Triage** | Security policy & maintainers | Published commitments in `SECURITY.md`, `README.md`, `README_de.md` |
+| `INV-SLA-10` | **48h Security SLA & 5-Day Triage** | Security policy & maintainers | Published goals in `SECURITY.md`, `README.md`, `README_de.md` |
 
 ---
 

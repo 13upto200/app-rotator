@@ -22,7 +22,7 @@ All contributions must strictly adhere to our core architectural invariants:
 7. **Single-Instance Mutex Lock (`INV-LOCKFILE-07`)**: Strict single-instance file lock protection (`app-rotator.lock`) prevents duplicate engine or system tray instances.
 8. **Non-Invasive AppX Shell Activation (`INV-AUMID-08`)**: Modern Windows Store / AppX application launches use fixed parameter vectors (`explorer.exe shell:AppsFolder\<AUMID>`) without shell invocation.
 9. **Cloud-Sync & Conflict Resilience (`INV-SYNC-09`)**: Runtime state resides strictly outside cloud-synchronized directories (e.g. OneDrive); `.gitignore` enforces multi-host sync and lock protection.
-10. **48h Security Response SLA & 5-Day Triage (`INV-SLA-10`)**: Binding commitment to triage security notices within 48 hours and provide initial assessment within 5 business days via `security@dev-bricks.org`, `security@open-bricks.org`, and `support@lukasgeiger.com`.
+10. **48h Security Response SLA & 5-Day Triage (`INV-SLA-10`)**: Goal to triage security notices within 48 hours and provide initial assessment within 5 business days via `kontakt@lukas-geiger-ai.de`.
 
 ### 2. Plan D Local Development Workflow
 
@@ -86,7 +86,7 @@ Alle Beiträge müssen unsere verbindlichen Kern-Invarianten strikt einhalten:
 7. **Single-Instance Mutex-Dateisperre (`INV-LOCKFILE-07`)**: Eine strikte Datei-Sperre (`app-rotator.lock`) verhindert parallele Instanzen von Engine oder System-Tray.
 8. **Nicht-invasive AppX-Shell-Aktivierung (`INV-AUMID-08`)**: Moderne Windows-Store-/AppX-Anwendungen werden über feste Parametervektoren (`explorer.exe shell:AppsFolder\<AUMID>`) ohne Shell-Ausführung gestartet.
 9. **Cloud-Sync- & Konflikt-Resilienz (`INV-SYNC-09`)**: Laufzeitdaten liegen strikt außerhalb synchronisierter Cloud-Ordner; `.gitignore` schützt vor Multi-Host- und Lock-Konflikten.
-10. **48h Sicherheits-SLA & 5-Tage-Triage (`INV-SLA-10`)**: Verbindliche Zusage zur Triage von Sicherheitsmeldungen innerhalb von 48 Stunden und Erstbewertung innerhalb von 5 Werktagen via `security@dev-bricks.org`, `security@open-bricks.org` und `support@lukasgeiger.com`.
+10. **48h Sicherheits-SLA & 5-Tage-Triage (`INV-SLA-10`)**: Zielvorgabe zur Triage von Sicherheitsmeldungen innerhalb von 48 Stunden und Erstbewertung innerhalb von 5 Werktagen via `kontakt@lukas-geiger-ai.de`.
 
 ### 2. Plan D Lokaler Entwicklungs-Workflow
 
